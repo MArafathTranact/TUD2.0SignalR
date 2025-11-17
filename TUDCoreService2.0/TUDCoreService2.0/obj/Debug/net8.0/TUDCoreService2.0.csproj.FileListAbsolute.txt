@@ -1,0 +1,292 @@
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.config
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.Development.json
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.json
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.exe
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.Websocket.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Serializer.Newtonsoft.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Primitives.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.Core.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Client.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.Core.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Features.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.Polly.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Extensions.Logging.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Loki.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.Extensions.Http.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Ports.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.ServerSentEvents.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Reactive.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Json.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Threading.Channels.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.AssemblyReference.cache
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfoInputs.cache
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfo.cs
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.CoreCompileInputs.cache
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreS.83614F3A.Up2Date
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\refint\TUDCoreService2.0.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.pdb
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.deps.json
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.runtimeconfig.json
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.dll
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.pdb
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.genruntimeconfig.cache
+C:\Tranact\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\ref\TUDCoreService2.0.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.config
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.json
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.exe
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.deps.json
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.runtimeconfig.json
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.pdb
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.Websocket.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Serializer.Newtonsoft.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Primitives.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.Core.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Client.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Common.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.Core.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Common.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Features.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.Polly.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Extensions.Logging.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Loki.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.Extensions.Http.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Pipelines.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Ports.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.ServerSentEvents.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Reactive.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Json.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Threading.Channels.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.IO.Ports.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.AssemblyReference.cache
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfoInputs.cache
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfo.cs
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.CoreCompileInputs.cache
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreS.83614F3A.Up2Date
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\refint\TUDCoreService2.0.dll
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.pdb
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.genruntimeconfig.cache
+C:\Users\marafath\Downloads\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\ref\TUDCoreService2.0.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.config
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.Development.json
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\appsettings.json
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.exe
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.deps.json
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.runtimeconfig.json
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\TUDCoreService2.0.pdb
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Abstractions.Websocket.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Client.Serializer.Newtonsoft.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\GraphQL.Primitives.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.Core.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Mapster.DependencyInjection.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.Http.Formatting.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Connections.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Client.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.Http.Connections.Common.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Client.Core.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Common.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.AspNetCore.SignalR.Protocols.Json.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.CommandLine.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Features.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Hosting.WindowsServices.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Http.Polly.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Configuration.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Console.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.Debug.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventLog.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Logging.EventSource.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Extensions.Logging.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\NLog.Loki.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\Polly.Extensions.Http.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.IO.Ports.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Net.ServerSentEvents.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Reactive.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.ServiceProcess.ServiceController.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Text.Json.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\System.Threading.Channels.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.Messages.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\unix\lib\net8.0\System.IO.Ports.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.IO.Ports.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.ServiceProcess.ServiceController.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.AssemblyReference.cache
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.GeneratedMSBuildEditorConfig.editorconfig
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfoInputs.cache
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.AssemblyInfo.cs
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.csproj.CoreCompileInputs.cache
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.sourcelink.json
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreS.83614F3A.Up2Date
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\refint\TUDCoreService2.0.dll
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.pdb
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\TUDCoreService2.0.genruntimeconfig.cache
+D:\Arafath_PC_9222025\Arafath - 5202024\Arafath\Arafath\Tranact\TUD2.0SignalR\TUDCoreService2.0\TUDCoreService2.0\obj\Debug\net8.0\ref\TUDCoreService2.0.dll
